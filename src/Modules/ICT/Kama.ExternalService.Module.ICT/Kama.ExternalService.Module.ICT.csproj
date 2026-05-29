@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\Common\Kama.Application\Kama.Application.csproj" />
+    <ProjectReference Include="..\..\..\Common\Kama.Domain\Kama.Domain.csproj" />
+    <ProjectReference Include="..\..\..\Common\Kama.Infrastructure\Kama.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\..\Common\Kama.Presentation\Kama.Presentation.csproj" />
+  </ItemGroup>
+
+</Project>

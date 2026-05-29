@@ -1,0 +1,1262 @@
+[
+  {
+    "ActivityEndDate": "2030-12-31",
+    "AddressDesc": "تهران، خیابان آزادی، پلاک ۱۲۳",
+    "CreateDateTime": "2015-05-10T09:30:00",
+    "EmaiLAddress": "info@tehrantech.com",
+    "FaxNumber": "02188765432",
+    "FixPhoneNumber": "02188765431",
+    "Name": "شرکت فناوری تهران",
+    "NationalCode": "1012345678",
+    "PostCode": "1234567890",
+    "RegisterDate": "2015-05-10",
+    "RegisterNumber": "123456",
+    "SMSNumber": "09123456789",
+    "TheCICompanyType": {
+      "Code": "COMP-TECH",
+      "State": 1,
+      "Title": "فناوری اطلاعات"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-1",
+      "State": 1,
+      "UnitName": "واحد تهران مرکز"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-1",
+      "LocationName": "تهران",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-1",
+      "State": 1,
+      "UnitName": "واحد اصلی"
+    },
+    "WebAddress": "www.tehrantech.com",
+    "IssuanceDate": "2015-06-15"
+  },
+  {
+    "ActivityEndDate": "2028-06-30",
+    "AddressDesc": "اصفهان، خیابان امام، پلاک ۴۵",
+    "CreateDateTime": "2018-03-15T14:20:00",
+    "EmaiLAddress": "contact@isfahansteel.com",
+    "FaxNumber": "03134567890",
+    "FixPhoneNumber": "03134567891",
+    "Name": "فولاد اصفهان",
+    "NationalCode": "2012345678",
+    "PostCode": "2345678901",
+    "RegisterDate": "2018-03-15",
+    "RegisterNumber": "234567",
+    "SMSNumber": "09129876543",
+    "TheCICompanyType": {
+      "Code": "COMP-IND",
+      "State": 1,
+      "Title": "صنعتی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-2",
+      "State": 1,
+      "UnitName": "واحد اصفهان"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-2",
+      "LocationName": "اصفهان",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-2",
+      "State": 1,
+      "UnitName": "واحد تولید"
+    },
+    "WebAddress": "www.isfahansteel.com",
+    "IssuanceDate": "2018-04-20"
+  },
+  {
+    "ActivityEndDate": "2035-01-01",
+    "AddressDesc": "مشهد، بلوار وکیل آباد، پلاک ۶۷",
+    "CreateDateTime": "2020-11-05T10:15:00",
+    "EmaiLAddress": "support@mashhadpharma.com",
+    "FaxNumber": "05134567890",
+    "FixPhoneNumber": "05134567891",
+    "Name": "داروسازی مشهد",
+    "NationalCode": "3012345678",
+    "PostCode": "3456789012",
+    "RegisterDate": "2020-11-05",
+    "RegisterNumber": "345678",
+    "SMSNumber": "09137654321",
+    "TheCICompanyType": {
+      "Code": "COMP-PHARMA",
+      "State": 1,
+      "Title": "دارویی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-3",
+      "State": 1,
+      "UnitName": "واحد مشهد"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-3",
+      "LocationName": "مشهد",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-3",
+      "State": 1,
+      "UnitName": "واحد تحقیق و توسعه"
+    },
+    "WebAddress": "www.mashhadpharma.com",
+    "IssuanceDate": "2020-12-10"
+  },
+  {
+    "ActivityEndDate": "2027-09-30",
+    "AddressDesc": "شیراز، خیابان زند، پلاک ۸۹",
+    "CreateDateTime": "2019-07-22T11:45:00",
+    "EmaiLAddress": "info@shirazfood.com",
+    "FaxNumber": "07123456789",
+    "FixPhoneNumber": "07123456788",
+    "Name": "صنایع غذایی شیراز",
+    "NationalCode": "4012345678",
+    "PostCode": "4567890123",
+    "RegisterDate": "2019-07-22",
+    "RegisterNumber": "456789",
+    "SMSNumber": "09121234567",
+    "TheCICompanyType": {
+      "Code": "COMP-FOOD",
+      "State": 1,
+      "Title": "صنایع غذایی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-4",
+      "State": 1,
+      "UnitName": "واحد شیراز"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-4",
+      "LocationName": "شیراز",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-4",
+      "State": 1,
+      "UnitName": "واحد فرآوری"
+    },
+    "WebAddress": "www.shirazfood.com",
+    "IssuanceDate": "2019-08-25"
+  },
+  {
+    "ActivityEndDate": "2032-03-15",
+    "AddressDesc": "تبریز، خیابان امام خمینی، پلاک ۳۴",
+    "CreateDateTime": "2017-02-18T08:30:00",
+    "EmaiLAddress": "contact@tabrizauto.com",
+    "FaxNumber": "04134567890",
+    "FixPhoneNumber": "04134567891",
+    "Name": "صنایع خودروسازی تبریز",
+    "NationalCode": "5012345678",
+    "PostCode": "5678901234",
+    "RegisterDate": "2017-02-18",
+    "RegisterNumber": "567890",
+    "SMSNumber": "09129876543",
+    "TheCICompanyType": {
+      "Code": "COMP-AUTO",
+      "State": 1,
+      "Title": "خودروسازی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-5",
+      "State": 1,
+      "UnitName": "واحد تبریز"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-5",
+      "LocationName": "تبریز",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-5",
+      "State": 1,
+      "UnitName": "واحد مونتاژ"
+    },
+    "WebAddress": "www.tabrizauto.com",
+    "IssuanceDate": "2017-03-20"
+  },
+  {
+    "ActivityEndDate": "2026-12-31",
+    "AddressDesc": "کرج، بلوار دانشجو، پلاک ۵۶",
+    "CreateDateTime": "2021-09-10T13:20:00",
+    "EmaiLAddress": "info@karajtextile.com",
+    "FaxNumber": "02634567890",
+    "FixPhoneNumber": "02634567891",
+    "Name": "نساجی کرج",
+    "NationalCode": "6012345678",
+    "PostCode": "6789012345",
+    "RegisterDate": "2021-09-10",
+    "RegisterNumber": "678901",
+    "SMSNumber": "09123456789",
+    "TheCICompanyType": {
+      "Code": "COMP-TEXTILE",
+      "State": 1,
+      "Title": "نساجی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-6",
+      "State": 1,
+      "UnitName": "واحد کرج"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-6",
+      "LocationName": "کرج",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-6",
+      "State": 1,
+      "UnitName": "واحد بافندگی"
+    },
+    "WebAddress": "www.karajtextile.com",
+    "IssuanceDate": "2021-10-15"
+  },
+  {
+    "ActivityEndDate": "2031-07-31",
+    "AddressDesc": "اهواز، خیابان نادری، پلاک ۷۸",
+    "CreateDateTime": "2016-04-25T16:10:00",
+    "EmaiLAddress": "contact@ahvazoil.com",
+    "FaxNumber": "06134567890",
+    "FixPhoneNumber": "06134567891",
+    "Name": "پتروشیمی اهواز",
+    "NationalCode": "7012345678",
+    "PostCode": "7890123456",
+    "RegisterDate": "2016-04-25",
+    "RegisterNumber": "789012",
+    "SMSNumber": "09127654321",
+    "TheCICompanyType": {
+      "Code": "COMP-PETRO",
+      "State": 1,
+      "Title": "پتروشیمی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-7",
+      "State": 1,
+      "UnitName": "واحد اهواز"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-7",
+      "LocationName": "اهواز",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-7",
+      "State": 1,
+      "UnitName": "واحد پالایش"
+    },
+    "WebAddress": "www.ahvazoil.com",
+    "IssuanceDate": "2016-05-30"
+  },
+  {
+    "ActivityEndDate": "2029-05-20",
+    "AddressDesc": "رشت، خیابان امام رضا، پلاک ۱۲",
+    "CreateDateTime": "2018-11-15T09:45:00",
+    "EmaiLAddress": "info@rashtagri.com",
+    "FaxNumber": "01334567890",
+    "FixPhoneNumber": "01334567891",
+    "Name": "کشاورزی رشت",
+    "NationalCode": "8012345678",
+    "PostCode": "8901234567",
+    "RegisterDate": "2018-11-15",
+    "RegisterNumber": "890123",
+    "SMSNumber": "09129876543",
+    "TheCICompanyType": {
+      "Code": "COMP-AGRI",
+      "State": 1,
+      "Title": "کشاورزی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-8",
+      "State": 1,
+      "UnitName": "واحد رشت"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-8",
+      "LocationName": "رشت",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-8",
+      "State": 1,
+      "UnitName": "واحد کشت و صنعت"
+    },
+    "WebAddress": "www.rashtagri.com",
+    "IssuanceDate": "2018-12-20"
+  },
+  {
+    "ActivityEndDate": "2033-10-10",
+    "AddressDesc": "قم، بلوار امین، پلاک ۲۳",
+    "CreateDateTime": "2014-08-12T14:30:00",
+    "EmaiLAddress": "contact@qommining.com",
+    "FaxNumber": "02534567890",
+    "FixPhoneNumber": "02534567891",
+    "Name": "معدن قم",
+    "NationalCode": "9012345678",
+    "PostCode": "9012345678",
+    "RegisterDate": "2014-08-12",
+    "RegisterNumber": "901234",
+    "SMSNumber": "09123456789",
+    "TheCICompanyType": {
+      "Code": "COMP-MINING",
+      "State": 1,
+      "Title": "معدن"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-9",
+      "State": 1,
+      "UnitName": "واحد قم"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-9",
+      "LocationName": "قم",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-9",
+      "State": 1,
+      "UnitName": "واحد استخراج"
+    },
+    "WebAddress": "www.qommining.com",
+    "IssuanceDate": "2014-09-15"
+  },
+  {
+    "ActivityEndDate": "2027-12-31",
+    "AddressDesc": "کرمان، بلوار جمهوری، پلاک ۴۵",
+    "CreateDateTime": "2022-01-05T10:20:00",
+    "EmaiLAddress": "info@kermanenergy.com",
+    "FaxNumber": "03434567890",
+    "FixPhoneNumber": "03434567891",
+    "Name": "انرژی کرمان",
+    "NationalCode": "1023456789",
+    "PostCode": "0123456789",
+    "RegisterDate": "2022-01-05",
+    "RegisterNumber": "012345",
+    "SMSNumber": "09127654321",
+    "TheCICompanyType": {
+      "Code": "COMP-ENERGY",
+      "State": 1,
+      "Title": "انرژی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-10",
+      "State": 1,
+      "UnitName": "واحد کرمان"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-10",
+      "LocationName": "کرمان",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-10",
+      "State": 1,
+      "UnitName": "واحد نیروگاه"
+    },
+    "WebAddress": "www.kermanenergy.com",
+    "IssuanceDate": "2022-02-10"
+  },
+  {
+    "ActivityEndDate": "2030-06-30",
+    "AddressDesc": "اراک، خیابان امام، پلاک ۶۷",
+    "CreateDateTime": "2019-04-18T11:15:00",
+    "EmaiLAddress": "info@arakcement.com",
+    "FaxNumber": "08634567890",
+    "FixPhoneNumber": "08634567891",
+    "Name": "سیمان اراک",
+    "NationalCode": "1123456789",
+    "PostCode": "1123456789",
+    "RegisterDate": "2019-04-18",
+    "RegisterNumber": "112345",
+    "SMSNumber": "09123456789",
+    "TheCICompanyType": {
+      "Code": "COMP-CEMENT",
+      "State": 1,
+      "Title": "سیمان"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-11",
+      "State": 1,
+      "UnitName": "واحد اراک"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-11",
+      "LocationName": "اراک",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-11",
+      "State": 1,
+      "UnitName": "واحد تولید"
+    },
+    "WebAddress": "www.arakcement.com",
+    "IssuanceDate": "2019-05-20"
+  },
+  {
+    "ActivityEndDate": "2028-11-15",
+    "AddressDesc": "یزد، بلوار شهید صدوقی، پلاک ۳۴",
+    "CreateDateTime": "2020-07-22T09:30:00",
+    "EmaiLAddress": "contact@yazdtextile.com",
+    "FaxNumber": "03534567890",
+    "FixPhoneNumber": "03534567891",
+    "Name": "نساجی یزد",
+    "NationalCode": "1223456789",
+    "PostCode": "1223456789",
+    "RegisterDate": "2020-07-22",
+    "RegisterNumber": "122345",
+    "SMSNumber": "09129876543",
+    "TheCICompanyType": {
+      "Code": "COMP-TEXTILE",
+      "State": 1,
+      "Title": "نساجی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-12",
+      "State": 1,
+      "UnitName": "واحد یزد"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-12",
+      "LocationName": "یزد",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-12",
+      "State": 1,
+      "UnitName": "واحد بافندگی"
+    },
+    "WebAddress": "www.yazdtextile.com",
+    "IssuanceDate": "2020-08-25"
+  },
+  {
+    "ActivityEndDate": "2032-09-01",
+    "AddressDesc": "همدان، خیابان بوعلی، پلاک ۵۶",
+    "CreateDateTime": "2017-10-14T13:45:00",
+    "EmaiLAddress": "info@hamedanpharma.com",
+    "FaxNumber": "08134567890",
+    "FixPhoneNumber": "08134567891",
+    "Name": "داروسازی همدان",
+    "NationalCode": "1323456789",
+    "PostCode": "1323456789",
+    "RegisterDate": "2017-10-14",
+    "RegisterNumber": "132345",
+    "SMSNumber": "09127654321",
+    "TheCICompanyType": {
+      "Code": "COMP-PHARMA",
+      "State": 1,
+      "Title": "دارویی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-13",
+      "State": 1,
+      "UnitName": "واحد همدان"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-13",
+      "LocationName": "همدان",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-13",
+      "State": 1,
+      "UnitName": "واحد تحقیق و توسعه"
+    },
+    "WebAddress": "www.hamedanpharma.com",
+    "IssuanceDate": "2017-11-18"
+  },
+  {
+    "ActivityEndDate": "2027-03-31",
+    "AddressDesc": "بندرعباس، خیابان امام خمینی، پلاک ۷۸",
+    "CreateDateTime": "2021-02-28T15:20:00",
+    "EmaiLAddress": "contact@bandarport.com",
+    "FaxNumber": "07634567890",
+    "FixPhoneNumber": "07634567891",
+    "Name": "بندرگاه بندرعباس",
+    "NationalCode": "1423456789",
+    "PostCode": "1423456789",
+    "RegisterDate": "2021-02-28",
+    "RegisterNumber": "142345",
+    "SMSNumber": "09123456789",
+    "TheCICompanyType": {
+      "Code": "COMP-PORT",
+      "State": 1,
+      "Title": "بندری"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-14",
+      "State": 1,
+      "UnitName": "واحد بندرعباس"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-14",
+      "LocationName": "بندرعباس",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-14",
+      "State": 1,
+      "UnitName": "واحد لجستیک"
+    },
+    "WebAddress": "www.bandarport.com",
+    "IssuanceDate": "2021-04-05"
+  },
+  {
+    "ActivityEndDate": "2031-12-31",
+    "AddressDesc": "کرمانشاه، بلوار شهید بهشتی، پلاک ۱۲",
+    "CreateDateTime": "2016-09-05T10:10:00",
+    "EmaiLAddress": "info@kermanshahfood.com",
+    "FaxNumber": "08334567890",
+    "FixPhoneNumber": "08334567891",
+    "Name": "صنایع غذایی کرمانشاه",
+    "NationalCode": "1523456789",
+    "PostCode": "1523456789",
+    "RegisterDate": "2016-09-05",
+    "RegisterNumber": "152345",
+    "SMSNumber": "09129876543",
+    "TheCICompanyType": {
+      "Code": "COMP-FOOD",
+      "State": 1,
+      "Title": "صنایع غذایی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-15",
+      "State": 1,
+      "UnitName": "واحد کرمانشاه"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-15",
+      "LocationName": "کرمانشاه",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-15",
+      "State": 1,
+      "UnitName": "واحد فرآوری"
+    },
+    "WebAddress": "www.kermanshahfood.com",
+    "IssuanceDate": "2016-10-10"
+  },
+  {
+    "ActivityEndDate": "2029-08-15",
+    "AddressDesc": "ارومیه، خیابان امام، پلاک ۴۵",
+    "CreateDateTime": "2018-12-20T14:30:00",
+    "EmaiLAddress": "contact@urmiaagri.com",
+    "FaxNumber": "04434567890",
+    "FixPhoneNumber": "04434567891",
+    "Name": "کشاورزی ارومیه",
+    "NationalCode": "1623456789",
+    "PostCode": "1623456789",
+    "RegisterDate": "2018-12-20",
+    "RegisterNumber": "162345",
+    "SMSNumber": "09127654321",
+    "TheCICompanyType": {
+      "Code": "COMP-AGRI",
+      "State": 1,
+      "Title": "کشاورزی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-16",
+      "State": 1,
+      "UnitName": "واحد ارومیه"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-16",
+      "LocationName": "ارومیه",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-16",
+      "State": 1,
+      "UnitName": "واحد کشت و صنعت"
+    },
+    "WebAddress": "www.urmiaagri.com",
+    "IssuanceDate": "2019-01-25"
+  },
+  {
+    "ActivityEndDate": "2030-04-30",
+    "AddressDesc": "زاهدان، بلوار دانشگاه، پلاک ۲۳",
+    "CreateDateTime": "2020-05-15T09:15:00",
+    "EmaiLAddress": "info@zahedanmining.com",
+    "FaxNumber": "05434567890",
+    "FixPhoneNumber": "05434567891",
+    "Name": "معدن زاهدان",
+    "NationalCode": "1723456789",
+    "PostCode": "1723456789",
+    "RegisterDate": "2020-05-15",
+    "RegisterNumber": "172345",
+    "SMSNumber": "09123456789",
+    "TheCICompanyType": {
+      "Code": "COMP-MINING",
+      "State": 1,
+      "Title": "معدن"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-17",
+      "State": 1,
+      "UnitName": "واحد زاهدان"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-17",
+      "LocationName": "زاهدان",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-17",
+      "State": 1,
+      "UnitName": "واحد استخراج"
+    },
+    "WebAddress": "www.zahedanmining.com",
+    "IssuanceDate": "2020-06-20"
+  },
+  {
+    "ActivityEndDate": "2033-07-31",
+    "AddressDesc": "ساری، خیابان انقلاب، پلاک ۵۶",
+    "CreateDateTime": "2015-11-30T16:45:00",
+    "EmaiLAddress": "contact@sarienergy.com",
+    "FaxNumber": "01134567890",
+    "FixPhoneNumber": "01134567891",
+    "Name": "انرژی ساری",
+    "NationalCode": "1823456789",
+    "PostCode": "1823456789",
+    "RegisterDate": "2015-11-30",
+    "RegisterNumber": "182345",
+    "SMSNumber": "09129876543",
+    "TheCICompanyType": {
+      "Code": "COMP-ENERGY",
+      "State": 1,
+      "Title": "انرژی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-18",
+      "State": 1,
+      "UnitName": "واحد ساری"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-18",
+      "LocationName": "ساری",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-18",
+      "State": 1,
+      "UnitName": "واحد نیروگاه"
+    },
+    "WebAddress": "www.sarienergy.com",
+    "IssuanceDate": "2016-01-05"
+  },
+  {
+    "ActivityEndDate": "2028-05-20",
+    "AddressDesc": "قزوین، بلوار شهید بابایی، پلاک ۷۸",
+    "CreateDateTime": "2019-08-22T10:30:00",
+    "EmaiLAddress": "info@qazvintech.com",
+    "FaxNumber": "02834567890",
+    "FixPhoneNumber": "02834567891",
+    "Name": "فناوری قزوین",
+    "NationalCode": "1923456789",
+    "PostCode": "1923456789",
+    "RegisterDate": "2019-08-22",
+    "RegisterNumber": "192345",
+    "SMSNumber": "09127654321",
+    "TheCICompanyType": {
+      "Code": "COMP-TECH",
+      "State": 1,
+      "Title": "فناوری اطلاعات"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-19",
+      "State": 1,
+      "UnitName": "واحد قزوین"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-19",
+      "LocationName": "قزوین",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-19",
+      "State": 1,
+      "UnitName": "واحد نرم افزار"
+    },
+    "WebAddress": "www.qazvintech.com",
+    "IssuanceDate": "2019-09-25"
+  },
+  {
+    "ActivityEndDate": "2032-12-31",
+    "AddressDesc": "گرگان، خیابان شالیکوبی، پلاک ۱۲",
+    "CreateDateTime": "2017-06-14T13:15:00",
+    "EmaiLAddress": "contact@golestanfood.com",
+    "FaxNumber": "01734567890",
+    "FixPhoneNumber": "01734567891",
+    "Name": "صنایع غذایی گلستان",
+    "NationalCode": "2023456789",
+    "PostCode": "2023456789",
+    "RegisterDate": "2017-06-14",
+    "RegisterNumber": "202345",
+    "SMSNumber": "09123456789",
+    "TheCICompanyType": {
+      "Code": "COMP-FOOD",
+      "State": 1,
+      "Title": "صنایع غذایی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-20",
+      "State": 1,
+      "UnitName": "واحد گرگان"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-20",
+      "LocationName": "گرگان",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-20",
+      "State": 1,
+      "UnitName": "واحد فرآوری"
+    },
+    "WebAddress": "www.golestanfood.com",
+    "IssuanceDate": "2017-07-20"
+  },
+  {
+    "ActivityEndDate": "2027-10-31",
+    "AddressDesc": "بوشهر، خیابان ساحلی، پلاک ۳۴",
+    "CreateDateTime": "2021-03-10T11:45:00",
+    "EmaiLAddress": "info@bushehrport.com",
+    "FaxNumber": "07734567890",
+    "FixPhoneNumber": "07734567891",
+    "Name": "بندرگاه بوشهر",
+    "NationalCode": "2123456789",
+    "PostCode": "2123456789",
+    "RegisterDate": "2021-03-10",
+    "RegisterNumber": "212345",
+    "SMSNumber": "09129876543",
+    "TheCICompanyType": {
+      "Code": "COMP-PORT",
+      "State": 1,
+      "Title": "بندری"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-21",
+      "State": 1,
+      "UnitName": "واحد بوشهر"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-21",
+      "LocationName": "بوشهر",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-21",
+      "State": 1,
+      "UnitName": "واحد لجستیک"
+    },
+    "WebAddress": "www.bushehrport.com",
+    "IssuanceDate": "2021-04-15"
+  },
+  {
+    "ActivityEndDate": "2031-05-15",
+    "AddressDesc": "خرم آباد، بلوار شهید مطهری، پلاک ۵۶",
+    "CreateDateTime": "2016-12-05T14:20:00",
+    "EmaiLAddress": "contact@lorestansteel.com",
+    "FaxNumber": "06634567890",
+    "FixPhoneNumber": "06634567891",
+    "Name": "فولاد لرستان",
+    "NationalCode": "2223456789",
+    "PostCode": "2223456789",
+    "RegisterDate": "2016-12-05",
+    "RegisterNumber": "222345",
+    "SMSNumber": "09127654321",
+    "TheCICompanyType": {
+      "Code": "COMP-STEEL",
+      "State": 1,
+      "Title": "فولاد"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-22",
+      "State": 1,
+      "UnitName": "واحد خرم آباد"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-22",
+      "LocationName": "خرم آباد",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-22",
+      "State": 1,
+      "UnitName": "واحد تولید"
+    },
+    "WebAddress": "www.lorestansteel.com",
+    "IssuanceDate": "2017-01-10"
+  },
+  {
+    "ActivityEndDate": "2030-11-30",
+    "AddressDesc": "سنندج، خیابان پاسداران، پلاک ۷۸",
+    "CreateDateTime": "2018-05-18T10:10:00",
+    "EmaiLAddress": "info@kurdistanagri.com",
+    "FaxNumber": "08734567890",
+    "FixPhoneNumber": "08734567891",
+    "Name": "کشاورزی کردستان",
+    "NationalCode": "2323456789",
+    "PostCode": "2323456789",
+    "RegisterDate": "2018-05-18",
+    "RegisterNumber": "232345",
+    "SMSNumber": "09123456789",
+    "TheCICompanyType": {
+      "Code": "COMP-AGRI",
+      "State": 1,
+      "Title": "کشاورزی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-23",
+      "State": 1,
+      "UnitName": "واحد سنندج"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-23",
+      "LocationName": "سنندج",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-23",
+      "State": 1,
+      "UnitName": "واحد کشت و صنعت"
+    },
+    "WebAddress": "www.kurdistanagri.com",
+    "IssuanceDate": "2018-06-20"
+  },
+  {
+    "ActivityEndDate": "2029-03-15",
+    "AddressDesc": "بجنورد، بلوار معلم، پلاک ۱۲",
+    "CreateDateTime": "2020-09-22T15:30:00",
+    "EmaiLAddress": "contact@bojnurdmining.com",
+    "FaxNumber": "05834567890",
+    "FixPhoneNumber": "05834567891",
+    "Name": "معدن بجنورد",
+    "NationalCode": "2423456789",
+    "PostCode": "2423456789",
+    "RegisterDate": "2020-09-22",
+    "RegisterNumber": "242345",
+    "SMSNumber": "09129876543",
+    "TheCICompanyType": {
+      "Code": "COMP-MINING",
+      "State": 1,
+      "Title": "معدن"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-24",
+      "State": 1,
+      "UnitName": "واحد بجنورد"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-24",
+      "LocationName": "بجنورد",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-24",
+      "State": 1,
+      "UnitName": "واحد استخراج"
+    },
+    "WebAddress": "www.bojnurdmining.com",
+    "IssuanceDate": "2020-10-25"
+  },
+  {
+    "ActivityEndDate": "2033-08-31",
+    "AddressDesc": "ایلام، خیابان شهید رجایی، پلاک ۳۴",
+    "CreateDateTime": "2015-04-12T09:45:00",
+    "EmaiLAddress": "info@ilampetro.com",
+    "FaxNumber": "08434567890",
+    "FixPhoneNumber": "08434567891",
+    "Name": "پتروشیمی ایلام",
+    "NationalCode": "2523456789",
+    "PostCode": "2523456789",
+    "RegisterDate": "2015-04-12",
+    "RegisterNumber": "252345",
+    "SMSNumber": "09127654321",
+    "TheCICompanyType": {
+      "Code": "COMP-PETRO",
+      "State": 1,
+      "Title": "پتروشیمی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-25",
+      "State": 1,
+      "UnitName": "واحد ایلام"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-25",
+      "LocationName": "ایلام",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-25",
+      "State": 1,
+      "UnitName": "واحد پالایش"
+    },
+    "WebAddress": "www.ilampetro.com",
+    "IssuanceDate": "2015-05-15"
+  },
+  {
+    "ActivityEndDate": "2028-07-31",
+    "AddressDesc": "شهرکرد، بلوار مدرس، پلاک ۵۶",
+    "CreateDateTime": "2019-10-08T12:15:00",
+    "EmaiLAddress": "contact@chaharmahalfood.com",
+    "FaxNumber": "03834567890",
+    "FixPhoneNumber": "03834567891",
+    "Name": "صنایع غذایی چهارمحال",
+    "NationalCode": "2623456789",
+    "PostCode": "2623456789",
+    "RegisterDate": "2019-10-08",
+    "RegisterNumber": "262345",
+    "SMSNumber": "09123456789",
+    "TheCICompanyType": {
+      "Code": "COMP-FOOD",
+      "State": 1,
+      "Title": "صنایع غذایی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-26",
+      "State": 1,
+      "UnitName": "واحد شهرکرد"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-26",
+      "LocationName": "شهرکرد",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-26",
+      "State": 1,
+      "UnitName": "واحد فرآوری"
+    },
+    "WebAddress": "www.chaharmahalfood.com",
+    "IssuanceDate": "2019-11-12"
+  },
+  {
+    "ActivityEndDate": "2032-06-30",
+    "AddressDesc": "سمنان، خیابان امام، پلاک ۷۸",
+    "CreateDateTime": "2017-08-25T14:40:00",
+    "EmaiLAddress": "info@semnancement.com",
+    "FaxNumber": "02334567890",
+    "FixPhoneNumber": "02334567891",
+    "Name": "سیمان سمنان",
+    "NationalCode": "2723456789",
+    "PostCode": "2723456789",
+    "RegisterDate": "2017-08-25",
+    "RegisterNumber": "272345",
+    "SMSNumber": "09129876543",
+    "TheCICompanyType": {
+      "Code": "COMP-CEMENT",
+      "State": 1,
+      "Title": "سیمان"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-27",
+      "State": 1,
+      "UnitName": "واحد سمنان"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-27",
+      "LocationName": "سمنان",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-27",
+      "State": 1,
+      "UnitName": "واحد تولید"
+    },
+    "WebAddress": "www.semnancement.com",
+    "IssuanceDate": "2017-09-30"
+  },
+  {
+    "ActivityEndDate": "2027-12-15",
+    "AddressDesc": "زنجان، بلوار خرمشهر، پلاک ۱۲",
+    "CreateDateTime": "2021-01-15T11:20:00",
+    "EmaiLAddress": "contact@zanjantech.com",
+    "FaxNumber": "02434567890",
+    "FixPhoneNumber": "02434567891",
+    "Name": "فناوری زنجان",
+    "NationalCode": "2823456789",
+    "PostCode": "2823456789",
+    "RegisterDate": "2021-01-15",
+    "RegisterNumber": "282345",
+    "SMSNumber": "09127654321",
+    "TheCICompanyType": {
+      "Code": "COMP-TECH",
+      "State": 1,
+      "Title": "فناوری اطلاعات"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-28",
+      "State": 1,
+      "UnitName": "واحد زنجان"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-28",
+      "LocationName": "زنجان",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-28",
+      "State": 1,
+      "UnitName": "واحد نرم افزار"
+    },
+    "WebAddress": "www.zanjantech.com",
+    "IssuanceDate": "2021-02-20"
+  },
+  {
+    "ActivityEndDate": "2031-04-30",
+    "AddressDesc": "یزد، بلوار شهید صدوقی، پلاک ۳۴",
+    "CreateDateTime": "2016-07-20T16:25:00",
+    "EmaiLAddress": "info@yazdtextile.com",
+    "FaxNumber": "03534567890",
+    "FixPhoneNumber": "03534567891",
+    "Name": "نساجی یزد",
+    "NationalCode": "2923456789",
+    "PostCode": "2923456789",
+    "RegisterDate": "2016-07-20",
+    "RegisterNumber": "292345",
+    "SMSNumber": "09123456789",
+    "TheCICompanyType": {
+      "Code": "COMP-TEXTILE",
+      "State": 1,
+      "Title": "نساجی"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-29",
+      "State": 1,
+      "UnitName": "واحد یزد"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-29",
+      "LocationName": "یزد",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-29",
+      "State": 1,
+      "UnitName": "واحد بافندگی"
+    },
+    "WebAddress": "www.yazdtextile.com",
+    "IssuanceDate": "2016-08-25"
+  },
+  {
+    "ActivityEndDate": "2030-09-15",
+    "AddressDesc": "قم، بلوار امین، پلاک ۵۶",
+    "CreateDateTime": "2018-04-05T10:50:00",
+    "EmaiLAddress": "contact@qommining.com",
+    "FaxNumber": "02534567890",
+    "FixPhoneNumber": "02534567891",
+    "Name": "معدن قم",
+    "NationalCode": "3023456789",
+    "PostCode": "3023456789",
+    "RegisterDate": "2018-04-05",
+    "RegisterNumber": "302345",
+    "SMSNumber": "09129876543",
+    "TheCICompanyType": {
+      "Code": "COMP-MINING",
+      "State": 1,
+      "Title": "معدن"
+    },
+    "TheNAJAUnit": {
+      "Code": "NAJA-30",
+      "State": 1,
+      "UnitName": "واحد قم"
+    },
+    "TheGeoLocation": {
+      "State": 1,
+      "LocationCode": "LOC-30",
+      "LocationName": "قم",
+      "LocationType": 1
+    },
+    "TheObjectState": {
+      "Code": "ACTIVE",
+      "StateType": 1,
+      "Title": "فعال"
+    },
+    "TheUnit": {
+      "Code": "UNIT-30",
+      "State": 1,
+      "UnitName": "واحد استخراج"
+    },
+    "WebAddress": "www.qommining.com",
+    "IssuanceDate": "2018-05-10"
+  }
+]

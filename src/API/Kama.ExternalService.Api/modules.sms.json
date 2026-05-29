@@ -1,0 +1,30 @@
+{
+  "Magfa": {
+    "Host": "https://sms.magfa.com/api/http/sms/v2/",
+    "Domain": "http://localhost",
+    "Username": "hefz_2527",
+    "Password": "LYzRTGe3LISGMPTO",
+    "SenderNumber": "30002527",
+    "UseFakeSender": true
+  },
+  "Talirkou": {
+    "TokenUrl": "https://pgsb.iran.gov.ir/oauth/token",
+    "ApiUrl": "https://pgsb.iran.gov.ir/api/client/apim/v1/mgovsmsussd/gwsms/smssend",
+    "ClientCredentials": "YXJvcGdnb3ZDbGllbnQ6dEFiN3ltZDdtelhCVjZuSA==",
+    "Username": "aropggov",
+    "Password": "Arogov@9152",
+    "Pid": "633adb179fde85414ed2fcbf",
+    "PanelUsername": "aropggov",
+    "PanelPassword": "Arogov@9152",
+    "PanelSenderNumber": "40401102",
+    "UseFakeSender": true
+  },
+  "Chapar": {
+    "ApiBaseUrl": "https://gsbservices.iran.gov.ir/newsazmantanzim/SendRequest/",
+    "ApiKey": "2xUrpPvaN3kdzLsJ",
+    "Username": "31102000001",
+    "Password": "Ar0@!tO2022",
+    "ChecksumSecret": "FpeJjO6CEnLGHocTPiIAMxDrz5BduY87",
+    "UseFakeSender": true
+  }
+}

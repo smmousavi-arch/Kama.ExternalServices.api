@@ -1,0 +1,74 @@
+variables:
+  APP_NAME: kama-external-api
+  CONTAINER_HOST_PORT: 8090
+  APP_VERSION: 2.8.8
+  IMAGE_TAG: $APP_VERSION.${CI_PIPELINE_IID}
+  IMAGE_NAME: ${DOCKER_REGISTRY_URL}/$APP_NAME
+  SERVER_PORT: ${DEV_SERVER_PORT}
+  SERVER_USERNAME: ${DEV_SERVER_USERNAME}
+  SERVER_IP: ${DEV_SERVER_IP}
+  NUGET_PACKAGES_DIRECTORY: '.nuget'
+  
+stages:
+  - artifact 
+  - build 
+  - dev-deploy 
+  - stage-deploy 
+
+
+include:  
+   - project: devops/include/deployon_dev 
+     ref: main
+     file: dev.yml 
+   - project: devops/include/deployon_dev 
+     ref: main
+     file: stage.yml
+
+build_artifact:   
+  stage: artifact 
+  only:
+    - main
+    - development
+    - /^release-.*$/
+  tags:
+   - docker-shared
+  image: docker.kamadev.ir/dotnet/sdk:9.0
+  before_script: 
+   - '[[ $CI_COMMIT_BRANCH == *"dev"* ]] &&  CONFIG=Dev ; [[ $CI_COMMIT_BRANCH == *"main"* ]] && CONFIG=Release ; [[ $CI_COMMIT_BRANCH == *"release"* ]] && CONFIG=Stage'
+   # - '[[ $CI_COMMIT_BRANCH == *"dev"* ]] &&  ASPNETCORE_ENVIRONMENT=Dev ; [[ $CI_COMMIT_BRANCH == *"main"* ]] && ASPNETCORE_ENVIRONMENT=Release ; [[ $CI_COMMIT_BRANCH == *"release"* ]] && ASPNETCORE_ENVIRONMENT=Stage'
+  script:
+    #- apt-get update && apt-get install -y libfreetype6 libfreetype6-dev fontconfig 
+    - dotnet restore --packages $NUGET_PACKAGES_DIRECTORY
+    # - dotnet publish --no-restore -c $ASPNETCORE_ENVIRONMENT -o out
+    - dotnet publish --no-restore -c $CONFIG -o out
+    - ls -la out/
+    - du -h -d 1
+  cache:
+    key: gitlab-cache
+    paths:
+      - '$NUGET_PACKAGES_DIRECTORY'      
+  artifacts:
+    name: "$CI_COMMIT_REF_NAME"
+    expire_in: 1 week
+    paths:
+    - out
+
+
+build-images:
+  stage: build
+  only:
+    - main
+    - development
+    - /^release-.*$/
+  tags:
+    - shell-shared
+  before_script:
+    - docker login -u ${DOCKER_REGISTRY_USERNAME} -p ${DOCKER_REGISTRY_PASSWORD} ${DOCKER_REGISTRY_URL}
+  script:
+    - docker build -t $IMAGE_NAME:$IMAGE_TAG -t $IMAGE_NAME:latest  .
+    - docker push $IMAGE_NAME:$IMAGE_TAG
+    - docker push $IMAGE_NAME:latest
+  after_script:
+    - docker image remove $IMAGE_NAME:$IMAGE_TAG
+    - docker image remove $IMAGE_NAME:latest
+

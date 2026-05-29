@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Configurations>Debug;Release;Dev;Stage</Configurations>
+    <RootNamespace>Kama.ExternalIntegration.Abstractions</RootNamespace>
+    <AssemblyName>Kama.ExternalIntegration.Abstractions</AssemblyName>
+  </PropertyGroup>
+</Project>

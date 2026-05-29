@@ -1,0 +1,10 @@
+{
+  "ConnectionStrings": {
+    "BankAccountManagement": "Server=localhost;Database=ExternalServices;Trusted_Connection=True;TrustServerCertificate=True;"
+  },
+  "BankAccountManagement": {
+    "MaxParallelRequests": 200,
+    "MaxRetryAttempts": 5,
+    "RetryDelayMilliseconds": 500
+  }
+}

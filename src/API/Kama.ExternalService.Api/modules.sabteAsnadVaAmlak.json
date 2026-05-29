@@ -1,0 +1,35 @@
+{
+  "SabteAsnadVaAmlak": {
+    "UseFakeData": true,
+    "Provider": "ApiManagement",
+
+    "GsbEndpoint": "",
+    "GsbUsername": "",
+    "GsbPassword": "",
+    "GsbServiceUsername": "",
+    "GsbServicePassword": "",
+    "GsbSoapNamespace": "",
+
+    "GsbRequestNatinalCodeEndpoint": "",
+    "GsbReviewNatinalCodeEndpoint": "",
+    "GsbChangeNatinalCodeEndpoint": "",
+    "GsbAddSuspendNatinalCodeEndpoint": "",
+    "GsbRemoveSuspendNatinalCodeEndpoint": "",
+    "GsbActivateNatinalCodeEndpoint": "",
+    "GsbDeActivateNatinalCodeEndpoint": "",
+    "GsbIsManagerEndpoint": "",
+
+    "ApiManagementHost": "",
+    "ApiManagementBundleId": "",
+    "ApiManagementUserKey": "",
+    "ApiManagementUsername": "",
+    "ApiManagementPassword": "",
+
+    "LegalPersonReviewBundleId": "",
+    "LegalPersonReviewUserKey": "",
+    "IsManagerBundleId": "",
+    "IsManagerUserKey": "",
+    "DocumentFlowChangeBundleId": "",
+    "DocumentFlowChangeUserKey": ""
+  }
+}

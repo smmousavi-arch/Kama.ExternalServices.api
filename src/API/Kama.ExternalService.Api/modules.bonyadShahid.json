@@ -1,0 +1,16 @@
+{
+  "BonyadShahid": {
+    "UseFakeData": true,
+    "Provider": "ApiManagement",
+    "ApiManagementHost": "http://apimgateway.edolat.ir",
+    "ApiManagementBundleId": "",
+    "ApiManagementUserKey": "",
+    "ApiManagementUsername": "",
+    "ApiManagementPassword": "",
+    "GsbEndpoint": "http://gsbservices.iran.gov.ir/bonyadeshahid/proxy/generalservicePS",
+    "GsbUsername": "",
+    "GsbPassword": "",
+    "GsbServiceUsername": "",
+    "GsbServicePassword": ""
+  }
+}

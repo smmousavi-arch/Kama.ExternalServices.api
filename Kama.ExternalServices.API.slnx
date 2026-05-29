@@ -1,0 +1,65 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Dev" />
+    <BuildType Name="Release" />
+    <BuildType Name="Stage" />
+  </Configurations>
+  <Folder Name="/src/" />
+  <Folder Name="/src/API/">
+    <Project Path="src/API/Kama.ExternalService.Api/Kama.ExternalService.Api.csproj" />
+  </Folder>
+  <Folder Name="/src/API/Solution Items/">
+    <File Path=".editorconfig" />
+    <File Path="Directory.Build.props" />
+    <File Path="nuget.config" />
+  </Folder>
+  <Folder Name="/src/Common/">
+    <Project Path="src/Common/Kama.Application/Kama.Application.csproj" />
+    <Project Path="src/Common/Kama.Domain/Kama.Domain.csproj" />
+    <Project Path="src/Common/Kama.ExternalIntegration.Abstractions/Kama.ExternalIntegration.Abstractions.csproj" />
+    <Project Path="src/Common/Kama.Infrastructure/Kama.Infrastructure.csproj" />
+    <Project Path="src/Common/Kama.Presentation/Kama.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+<Folder Name="/src/Modules/SabtAhval/">
+    <Project Path="src/Modules/SabtAhval/Kama.ExternalService.Module.SabtAhval/Kama.ExternalService.Module.SabtAhval.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Shahkar/">
+    <Project Path="src/Modules/Shahkar/Kama.ExternalService.Module.Shahkar/Kama.ExternalService.Module.Shahkar.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/PostalCode/">
+    <Project Path="src/Modules/PostalCode/Kama.ExternalService.Module.PostalCode/Kama.ExternalService.Module.PostalCode.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/BankAccountManagement/">
+    <Project Path="src/Modules/BankAccountManagement/Kama.ExternalService.Module.BankAccountManagement.Domain/Kama.ExternalService.Module.BankAccountManagement.Domain.csproj" />
+    <Project Path="src/Modules/BankAccountManagement/Kama.ExternalService.Module.BankAccountManagement.Application/Kama.ExternalService.Module.BankAccountManagement.Application.csproj" />
+    <Project Path="src/Modules/BankAccountManagement/Kama.ExternalService.Module.BankAccountManagement.Infrastructure/Kama.ExternalService.Module.BankAccountManagement.Infrastructure.csproj" />
+    <Project Path="src/Modules/BankAccountManagement/Kama.ExternalService.Module.BankAccountManagement.Presentation/Kama.ExternalService.Module.BankAccountManagement.Presentation.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/CentralBank/">
+    <Project Path="src/Modules/CentralBank/Kama.ExternalService.Module.CentralBank.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Sms/">
+    <Project Path="src/Modules/Sms/Kama.ExternalService.Module.Sms/Kama.ExternalService.Module.Sms.csproj">
+      <BuildType Solution="Dev|*" Project="Debug" />
+      <BuildType Solution="Stage|*" Project="Debug" />
+    </Project>
+  </Folder>
+  <Folder Name="/src/Modules/ICT/">
+    <Project Path="src/Modules/ICT/Kama.ExternalService.Module.ICT/Kama.ExternalService.Module.ICT.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/BonyadShahid/">
+    <Project Path="src/Modules/BonyadShahid/Kama.ExternalService.Module.BonyadShahid/Kama.ExternalService.Module.BonyadShahid.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/VezarateOlum/">
+    <Project Path="src/Modules/VezarateOlum/Kama.ExternalService.Module.VezarateOlum/Kama.ExternalService.Module.VezarateOlum.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/SabteAsnadVaAmlak/">
+    <Project Path="src/Modules/SabteAsnadVaAmlak/Kama.ExternalService.Module.SabteAsnadVaAmlak/Kama.ExternalService.Module.SabteAsnadVaAmlak.csproj" />
+  </Folder>
+  <Folder Name="/src/SDK/">
+    <Project Path="src/SDK/SabtAhval/Kama.ExternalService.Sdk.SabtAhval/Kama.ExternalService.Sdk.SabtAhval.csproj" />
+    <Project Path="src/SDK/SabtAhval/Kama.ExternalService.Sdk.SabtAhval.ConsumerSample/Kama.ExternalService.Sdk.SabtAhval.ConsumerSample.csproj" />
+  </Folder>
+</Solution>

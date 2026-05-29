@@ -1,0 +1,14 @@
+[
+  {
+    "NationalCode": "0073929190",
+    "legalId": "0073929190",
+    "ShebaId": "IR050120010000005027898526",
+    "Result": true
+  },
+  {
+    "NationalCode": "0073929190",
+    "legalId": "0073929190",
+    "ShebaId": "IR050120010000005027898520",
+    "Result": false
+  }
+]

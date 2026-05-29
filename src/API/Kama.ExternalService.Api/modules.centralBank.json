@@ -1,0 +1,9 @@
+{
+  "CentralBank": {
+    "BaseUrl": "http://apimgateway.edolat.ir/",
+    "BundleId": "96440d047185466a98d48214689a8626",
+    "UserKey": "a3e14db5-bc58-47ea-8072-723b7e9012d7",
+    "Authorization": "ZWRhcmlfZXN0ZWtoZGFtaV9zYXlhaF91c2VyOjctNFMyV01TNTVNM0Q=",
+    "UseFakeService": true
+  }
+}

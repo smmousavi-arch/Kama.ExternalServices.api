@@ -1,0 +1,10 @@
+{
+    "Magfa": {
+        "Host": "https://sms.magfa.com/api/http/sms/v2/",
+        "Domain": "http://localhost",
+        "Username": "hefz_2527",
+        "Password": "LYzRTGe3LISGMPTO",
+        "SenderNumber": "30002527",
+        "UseFakeSender": true
+    }
+}

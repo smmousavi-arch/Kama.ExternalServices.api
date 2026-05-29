@@ -1,0 +1,15 @@
+{
+  "ICT": {
+    "ApiManagementHost": "http://apimgateway.edolat.ir",
+    "GsbIctTokenHost": "",
+    "GsbIctHost": "",
+    "GsbIctBasicAuth": "",
+    "GsbIctStaticToken": "",
+    "PresentingDailyBundleId": "",
+    "PresentingDailyUserKey": "",
+    "PresentingDailyBasicAuth": "",
+    "OrganizationPersonBundleId": "",
+    "OrganizationPersonUserKey": "",
+    "OrganizationPersonBasicAuth": ""
+  }
+}

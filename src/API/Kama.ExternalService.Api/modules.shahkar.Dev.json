@@ -1,0 +1,15 @@
+{
+  "shahkar": {
+    "UseFakeData": true,
+    "Provider": "ApiManagement",
+    "ApiManagementHost": "http://apimgateway.edolat.ir",
+    "ApiManagementBundleId": "96440d047185466a98d48214689a8626",
+    "ApiManagementUserKey": "a3e14db5-bc58-47ea-8072-723b7e9012d7",
+    "GsbEndpoint": "http://10.0.233.254/sazmantanzim/shahkar/ServiceIDmatching",
+    "GsbUsername": "aro_gsb",
+    "GsbPassword": "Aro@123!Mq!",
+    "Username": "sazman_estekhdami",
+    "Password": "ed2ra_samkhami",
+    "FakeDataPath": "Files\/FakeData\/Shahkar-Responses.json"
+  }
+}
